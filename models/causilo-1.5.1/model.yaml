@@ -1,0 +1,16 @@
+name: Causilo 1.5
+version: "1.5.1"
+end_to_end: false
+tasks: [regression, binary, multiclass]
+variant: default
+hardware: gpu
+
+package: causilo==1.5.1
+checkpoint:
+  repo: nums-ai/causilo-1.5
+  revision: 4ca2275bae85014a19422e8c18fcf8f24c5c14e1
+  files: [classifier/config.json, classifier/model.safetensors, regressor/config.json, regressor/model.safetensors]
+licence: Apache-2.0 (code), Nums AI Model License (weights)
+pretraining_data: not disclosed
+
+code: https://github.com/nums-ai/causilo
